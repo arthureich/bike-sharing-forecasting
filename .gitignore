@@ -1,0 +1,34 @@
+# Downloaded datasets, private records, and generated artifacts
+/data/*
+!/data/README.md
+/runs/
+/private/
+/artifacts/
+*.zip
+*.pdf
+*.keras
+*.h5
+*.ckpt
+*.pkl
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Python / notebook environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
