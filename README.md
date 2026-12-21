@@ -2,6 +2,9 @@
 
 A comparative time-series forecasting study of simple RNN, LSTM and GRU for hourly bicycle rental demand. The project examines whether a longer historical window improves one-hour-ahead prediction, using daily and weekly demand patterns and three naive forecasting baselines.
 
+**Authors:** Arthur Augusto Eich and Heloisa Aparecida Alves  
+**Affiliation:** Graduate Program in Computing (PPGComp), UNIOESTE, 2026.
+
 ## Key finding
 
 In the original academic experiment, **LSTM with a 24-hour lookback achieved the lowest RMSE (52.929 rentals)**, reducing RMSE by approximately **49.3%** versus the best baseline (weekly seasonal naive). A longer window improved the simple RNN and GRU but did not improve LSTM; it increased training time for every neural architecture.
@@ -86,7 +89,7 @@ RELEASE_CHECKLIST.md             # Publication and versioning notes
 
 The study compares fixed model configurations; it does not establish a universally superior architecture. Longer windows also reduce the number of training examples. The test set contains only timestamps with complete valid windows for all models. This is a rolling one-hour-ahead setting, not an autonomous week-ahead forecast or a production deployment. Other limitations include a single training run per configuration, absence of hyperparameter search, univariate inputs, potential variation across hardware/software, and a baseline set limited to simple naive methods. Future work could include calendar/weather covariates, repeated runs, rolling-origin model selection and stronger statistical baselines.
 
-## Attribution
+## Authors and attribution
 
 Academic work developed collaboratively by **Arthur Augusto Eich and Heloisa Aparecida Alves**, for Machine Learning coursework in the Graduate Program in Computing (PPGComp), UNIOESTE, 2026. The portfolio edition preserves shared authorship and documents technical preparation separately; individual contributions are not attributed without agreement.
 
